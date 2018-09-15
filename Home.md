@@ -7,16 +7,16 @@ Available as package named nc.
 ## **-u**
 Description:   
 Use UDP instead of TCP.
-UDP (User Datagram Protocol) is an alternative communications protocol to TCP (Transmission Control Protocol) used primarily for establishing low-latency and loss-tolerating connections between applications on the internet
+UDP (User Datagram Protocol) is an alternative communications protocol to TCP (Transmission Control Protocol) used primarily for establishing low-latency and loss-tolerating connections between applications on the internet.
 UDP connections are opened instead of TCP when **-u** is specified. 
  ( Cannot be used together with **-c** or **-x**. )
 
 ![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_u.PNG)
 
 output explanation:
-Two terminals; one acts as a server and another as a client. 
-**nc -l -u -p 80**
-**nc** is now listening on port 80 for a connection. **-u** is to make UDP connection.
+Two terminals: one acts as a server and another as a client.\
+**nc -l -u -p 80**\
+**nc** is now listening on port 80 for a connection. **-u** is to make the connection using UDP.
 
 On a second console (terminal)
 **nc -u localhost 80**

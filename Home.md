@@ -15,7 +15,8 @@ UDP connections are opened instead of TCP when -u is specified.
 
 Open a UDP connection to port 53 of host.example.com:
 $ nc -u host.example.com 53
-![](       Unix-and-Shell-Programming-16CS33/capture_nc_u.PNG     )
+![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_u.PNG)
+
 output explanation:
 Two terminals; one acts as a server and another as a client. 
 nc -l -u -p 80
@@ -39,7 +40,9 @@ Set the routing table to be used.
  Internet Protocol (IP) network will be directed.
  All IP-enabled devices, including routers and switches, use routing tables.
  Commonly used routing tables include the local and main routing tables while the kernel supports up to 252 additional routing tables.
- 
+
+![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_V_rtable.PNG)
+
 output explanation:
 trying to set to use local route table.
 nc -v -V local
@@ -47,6 +50,8 @@ nc -v -V local
  
 -v
 Produce more verbose output.
+
+![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_v.PNG)
 
 output explanation:
 nc is now listening on port 80 for a TCP connection. It now gives deatiled information about the ongoing processes since -v is used.
@@ -59,6 +64,7 @@ Connections which cannot be established or are idle timeout after timeout second
 The -w flag has no effect on the -l option, i.e. nc will listen forever for a connection, with or without the -w flag. 
 The default is no timeout.
 
+![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_w.PNG) 
 output explanation:
 nc is now listening on port 80 for a TCP connection with a timeout of 2 seconds:
 $ sudo nc -l -u -w 2 -p 80
@@ -68,6 +74,10 @@ the connection timed out when the port was idle for 2 seconds.
 Use proxy_protocol when talking to the proxy server. 
 Supported protocols are 4 (SOCKS v.4), 5 (SOCKS v.5) and connect (HTTPS proxy). 
 If the protocol is not specified, SOCKS version 5 is used.
+
+
+![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_X.PNG)
+
 
 output explanation:
 Connect to port 42 of 0.0.0.0 via an HTTP proxy at 10.2.3.4, port 8080.

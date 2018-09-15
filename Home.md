@@ -5,7 +5,7 @@ protocol.
 Available as package named nc.
 
 ## **-u**
-Description:   
+Description:\
 Use UDP instead of TCP.\
 UDP (User Datagram Protocol) is an alternative communications protocol to TCP (Transmission Control Protocol) used primarily for establishing low-latency and loss-tolerating connections between applications on the internet.
 UDP connections are opened instead of TCP when **-u** is specified. 
@@ -13,7 +13,7 @@ UDP connections are opened instead of TCP when **-u** is specified.
 
 ![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_u.PNG)
 
-output explanation:
+Output explanation:\
 Two terminals: one acts as a server and another as a client.\
 **nc -l -u -p 80**\
 **nc** is now listening on port 80 for a connection. **-u** is to make the connection using UDP.
@@ -32,7 +32,7 @@ UDP connections set-up can be verified by using **netstat -au** which lists all 
 ## **-V** 
 syntax: **-V** _rtable_
 
-Description:   
+Description:\
 Set the routing table to be used.\
 A routing table is a set of rules, often viewed in table format, that is used to determine where data packets traveling over an 
  Internet Protocol (IP) network will be directed.
@@ -41,8 +41,8 @@ A routing table is a set of rules, often viewed in table format, that is used to
 
 ![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_V_rtable.PNG)
 
-output explanation:
-trying to set to use local route table.\
+Output explanation:\
+Trying to set to use local route table.\
 **nc -v -V local**\
  Here alternate routing table is not available.
  
@@ -50,12 +50,12 @@ trying to set to use local route table.\
 
 ## **-v**
 
-Description:   
+Description:\
 Produce more verbose output.
 Gives additional information about the processes which maybe "silent" by default.
 ![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_v.PNG)
 
-output explanation:
+Output explanation:\
 **nc** is now listening on port 80 for a TCP connection. It now gives deatiled information about the ongoing processes since **-v** is used.
  **-v -v** could be used to give much more detailed information.
  here it gives info about the port connection and ip address and the port used.
@@ -65,13 +65,14 @@ output explanation:
 ## **-w**
 syntax: **-w** _timeout_
 
-Description:   
+Description:\
 Connections which cannot be established or are idle  timeout after _timeout_ seconds.\
 The **-w** flag has no effect on the **-l** option, i.e. **nc** will listen forever for a connection, with or without the **-w** flag. 
 The default is no timeout.
 
-![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_w.PNG) 
-output explanation:
+![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_w.PNG)
+
+Output explanation:\
 **nc** is now listening on port 80 for a TCP connection with a timeout of 2 seconds:
 **$ sudo nc -l -u -w 2 -p 80**
 The connection timed out when the port was idle for 2 seconds.
@@ -81,7 +82,7 @@ The connection timed out when the port was idle for 2 seconds.
 ## **-X** 
 syntax: **-X** _proxy_protocol_
 
-Description:   
+Description:\
 Use _proxy_protocol_ when talking to the proxy server.\
 Supported protocols are **4** (SOCKS v.4), **5** (SOCKS v.5) and **connect** (HTTPS proxy). 
 If the protocol is not specified, SOCKS version 5 is used.
@@ -90,7 +91,7 @@ If the protocol is not specified, SOCKS version 5 is used.
 ![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_X.PNG)
 
 
-output explanation:
+Output explanation:\
 Connect to port 42 of 0.0.0.0 via an HTTP proxy at 10.2.3.4, port 8080.
 **$ nc -x 10.2.3.4:8080 -X connect 0.0.0.0 42**
 here network is unreachable.

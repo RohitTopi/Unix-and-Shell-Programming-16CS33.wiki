@@ -15,7 +15,7 @@ UDP connections are opened instead of TCP when -u is specified.
 
 Open a UDP connection to port 53 of host.example.com:
 $ nc -u host.example.com 53
-
+![](       Unix-and-Shell-Programming-16CS33/capture_nc_u.PNG     )
 output explanation:
 Two terminals; one acts as a server and another as a client. 
 nc -l -u -p 80

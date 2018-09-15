@@ -25,7 +25,7 @@ connect to the machine and port being listened on.
 There is now be a connection between the ports. Anything typed at the second console will be concatenated to the first, and vice-versa.
  After the connection has been set up, **nc** does not really care which side is being used 
 as a ‘server’ and which side is being used as a ‘client’. The connection may be terminated using an EOF (‘^D’).
-UDP connections set-up can be verified by using netstat -au which lists all the open UDP connections.
+UDP connections set-up can be verified by using **netstat -au** which lists all the open UDP connections.
 
 
 

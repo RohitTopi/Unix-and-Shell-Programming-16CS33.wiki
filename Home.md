@@ -42,8 +42,8 @@ A routing table is a set of rules, often viewed in table format, that is used to
 ![](https://github.com/RohitTopi/Unix-and-Shell-Programming-16CS33/blob/master/capture_nc_V_rtable.PNG)
 
 output explanation:
-trying to set to use local route table.
-**nc -v -V local**
+trying to set to use local route table.\
+**nc -v -V local**\
  Here alternate routing table is not available.
  
 
@@ -78,7 +78,7 @@ The connection timed out when the port was idle for 2 seconds.
 
 
 
-**-X** 
+## **-X** 
 syntax: **-X** _proxy_protocol_
 
 Description:   
